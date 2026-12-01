@@ -1,0 +1,97 @@
+{
+  "train_accuracy": 0.8958333134651184,
+  "train_loss": 0.2745016813278198,
+  "val_accuracy": 0.8500000238418579,
+  "val_loss": 0.35950130224227905,
+  "test_accuracy": 0.824999988079071,
+  "test_loss": 0.5025666952133179,
+  "best_epoch": 37,
+  "epochs_run": 49,
+  "n_train": 240,
+  "n_train_augmented": 1200,
+  "n_val": 80,
+  "n_test": 80,
+  "macro": {
+    "precision": 0.8596717171717172,
+    "recall": 0.825,
+    "f1": 0.8217618801906728
+  },
+  "weighted": {
+    "precision": 0.8596717171717172,
+    "recall": 0.825,
+    "f1": 0.8217618801906728
+  },
+  "per_class": [
+    {
+      "class": "Chainsaw",
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "support": 8
+    },
+    {
+      "class": "Clock tick",
+      "precision": 0.7777777777777778,
+      "recall": 0.875,
+      "f1": 0.8235294117647058,
+      "support": 8
+    },
+    {
+      "class": "Fire crackling",
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "support": 8
+    },
+    {
+      "class": "Crying baby",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 8
+    },
+    {
+      "class": "Dog",
+      "precision": 0.625,
+      "recall": 0.625,
+      "f1": 0.625,
+      "support": 8
+    },
+    {
+      "class": "Helicopter",
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.8888888888888888,
+      "support": 8
+    },
+    {
+      "class": "Rain",
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8,
+      "support": 8
+    },
+    {
+      "class": "Rooster",
+      "precision": 0.7272727272727273,
+      "recall": 1.0,
+      "f1": 0.8421052631578947,
+      "support": 8
+    },
+    {
+      "class": "Sea waves",
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "support": 8
+    },
+    {
+      "class": "Sneezing",
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "support": 8
+    }
+  ],
+  "parameters": 106778
+}
