@@ -4,6 +4,12 @@ A Deep Learning mini-project: a **CNN trained from scratch** classifies 5-second
 10 classes (ESC-10 subset of ESC-50) using **log-Mel spectrograms**, with a Streamlit web app for upload,
 live recording, visualization and explainability. No pretrained audio models, no hardcoded predictions.
 
+
+# SoundSense AI – Environmental Sound Classification Using CNN
+
+🚀 **Live Demo:** [Try SoundSense AI](https://soundsense-using-cnn-bclb2vrwbsu6aw2lvg3hwz.streamlit.app/)
+
+
 ## Results (from the included training run)
 
 Official folds: train = 1-3 (240 clips), validation = 4 (80), test = 5 (80). Numbers come from
