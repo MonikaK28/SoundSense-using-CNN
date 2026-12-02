@@ -1,11 +1,10 @@
-# SoundSense AI - Environmental Sound Classification and Recognition
+# SoundSense AI - Environmental Sound Classification and Prediction Using CNN
 
 A Deep Learning mini-project: a **CNN trained from scratch** classifies 5-second environmental recordings into
 10 classes (ESC-10 subset of ESC-50) using **log-Mel spectrograms**, with a Streamlit web app for upload,
 live recording, visualization and explainability. No pretrained audio models, no hardcoded predictions.
 
 
-# SoundSense AI – Environmental Sound Classification Using CNN
 
 🚀 **Live Demo:** [Try SoundSense AI](https://soundsense-using-cnn-bclb2vrwbsu6aw2lvg3hwz.streamlit.app/)
 
